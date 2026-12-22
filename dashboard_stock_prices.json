@@ -1,6 +1,6 @@
 {
   "source": "Yahoo Finance",
-  "generatedAt": "2026-12-19T02:31:08.037297+00:00",
+  "generatedAt": "2026-12-22T04:05:45.931846+00:00",
   "range": "5y",
   "interval": "1d",
   "companyCount": 13,
@@ -11,17 +11,9 @@
       "symbol": "6501.T",
       "currency": "JPY",
       "exchange": "JPX",
-      "latestCompletedDate": "2026-12-18",
-      "latestClose": 5689.0,
+      "latestCompletedDate": "2026-12-21",
+      "latestClose": 5899.0,
       "prices": [
-        {
-          "date": "2021-12-20",
-          "close": 1233.0
-        },
-        {
-          "date": "2021-12-21",
-          "close": 1248.6
-        },
         {
           "date": "2021-12-22",
           "close": 1249.2
@@ -4897,6 +4889,10 @@
         {
           "date": "2026-12-18",
           "close": 5689.0
+        },
+        {
+          "date": "2026-12-21",
+          "close": 5899.0
         }
       ]
     },
@@ -4908,10 +4904,6 @@
       "latestCompletedDate": "2026-12-18",
       "latestClose": 47.31,
       "prices": [
-        {
-          "date": "2021-12-20",
-          "close": 34.01
-        },
         {
           "date": "2021-12-21",
           "close": 33.92
@@ -9907,8 +9899,8 @@
       "symbol": "GEV",
       "currency": "USD",
       "exchange": "NYQ",
-      "latestCompletedDate": "2026-12-17",
-      "latestClose": 805.2,
+      "latestCompletedDate": "2026-12-21",
+      "latestClose": 822.17,
       "prices": [
         {
           "date": "2024-03-27",
@@ -12649,6 +12641,14 @@
         {
           "date": "2026-12-17",
           "close": 805.2
+        },
+        {
+          "date": "2026-12-18",
+          "close": 817.66
+        },
+        {
+          "date": "2026-12-21",
+          "close": 822.17
         }
       ]
     },
@@ -12657,17 +12657,9 @@
       "symbol": "ETN",
       "currency": "USD",
       "exchange": "NYQ",
-      "latestCompletedDate": "2026-12-17",
-      "latestClose": 331.68,
+      "latestCompletedDate": "2026-12-21",
+      "latestClose": 337.04,
       "prices": [
-        {
-          "date": "2021-12-20",
-          "close": 164.06
-        },
-        {
-          "date": "2021-12-21",
-          "close": 167.24
-        },
         {
           "date": "2021-12-22",
           "close": 166.74
@@ -17675,6 +17667,14 @@
         {
           "date": "2026-12-17",
           "close": 331.68
+        },
+        {
+          "date": "2026-12-18",
+          "close": 335.34
+        },
+        {
+          "date": "2026-12-21",
+          "close": 337.04
         }
       ]
     },
@@ -17683,13 +17683,9 @@
       "symbol": "ABBN.SW",
       "currency": "CHF",
       "exchange": "EBS",
-      "latestCompletedDate": "2026-12-17",
-      "latestClose": 68.52,
+      "latestCompletedDate": "2026-12-18",
+      "latestClose": 69.2,
       "prices": [
-        {
-          "date": "2021-12-20",
-          "close": 32.0503
-        },
         {
           "date": "2021-12-21",
           "close": 32.5587
@@ -22709,6 +22705,10 @@
         {
           "date": "2026-12-17",
           "close": 68.52
+        },
+        {
+          "date": "2026-12-18",
+          "close": 69.2
         }
       ]
     },
@@ -22717,13 +22717,9 @@
       "symbol": "SU.PA",
       "currency": "EUR",
       "exchange": "PAR",
-      "latestCompletedDate": "2026-12-17",
-      "latestClose": 229.65,
+      "latestCompletedDate": "2026-12-18",
+      "latestClose": 230.8,
       "prices": [
-        {
-          "date": "2021-12-20",
-          "close": 164.66
-        },
         {
           "date": "2021-12-21",
           "close": 166.34
@@ -27839,6 +27835,10 @@
         {
           "date": "2026-12-17",
           "close": 229.65
+        },
+        {
+          "date": "2026-12-18",
+          "close": 230.8
         }
       ]
     },
@@ -27847,13 +27847,9 @@
       "symbol": "ENR.DE",
       "currency": "EUR",
       "exchange": "GER",
-      "latestCompletedDate": "2026-12-17",
-      "latestClose": 130.8,
+      "latestCompletedDate": "2026-12-18",
+      "latestClose": 131.04,
       "prices": [
-        {
-          "date": "2021-12-20",
-          "close": 21.81
-        },
         {
           "date": "2021-12-21",
           "close": 22.38
@@ -32945,6 +32941,10 @@
         {
           "date": "2026-12-17",
           "close": 130.8
+        },
+        {
+          "date": "2026-12-18",
+          "close": 131.04
         }
       ]
     },
@@ -32953,13 +32953,9 @@
       "symbol": "ART.MC",
       "currency": "EUR",
       "exchange": "MCE",
-      "latestCompletedDate": "2026-12-17",
-      "latestClose": 27.6,
+      "latestCompletedDate": "2026-12-18",
+      "latestClose": 27.7,
       "prices": [
-        {
-          "date": "2021-12-20",
-          "close": 3.8
-        },
         {
           "date": "2021-12-21",
           "close": 3.74
@@ -38067,6 +38063,10 @@
         {
           "date": "2026-12-17",
           "close": 27.6
+        },
+        {
+          "date": "2026-12-18",
+          "close": 27.7
         }
       ]
     },
@@ -38075,17 +38075,9 @@
       "symbol": "6503.T",
       "currency": "JPY",
       "exchange": "JPX",
-      "latestCompletedDate": "2026-12-18",
-      "latestClose": 4983.0,
+      "latestCompletedDate": "2026-12-21",
+      "latestClose": 5146.0,
       "prices": [
-        {
-          "date": "2021-12-20",
-          "close": 1451.0
-        },
-        {
-          "date": "2021-12-21",
-          "close": 1484.0
-        },
         {
           "date": "2021-12-22",
           "close": 1495.5
@@ -42961,6 +42953,10 @@
         {
           "date": "2026-12-18",
           "close": 4983.0
+        },
+        {
+          "date": "2026-12-21",
+          "close": 5146.0
         }
       ]
     },
@@ -42969,17 +42965,9 @@
       "symbol": "CGPOWER.NS",
       "currency": "INR",
       "exchange": "NSI",
-      "latestCompletedDate": "2026-12-17",
-      "latestClose": 814.0,
+      "latestCompletedDate": "2026-12-18",
+      "latestClose": 802.0,
       "prices": [
-        {
-          "date": "2021-12-20",
-          "close": 166.35
-        },
-        {
-          "date": "2021-12-21",
-          "close": 174.6
-        },
         {
           "date": "2021-12-22",
           "close": 176.6
@@ -47911,6 +47899,10 @@
         {
           "date": "2026-12-17",
           "close": 814.0
+        },
+        {
+          "date": "2026-12-18",
+          "close": 802.0
         }
       ]
     },
@@ -47919,17 +47911,9 @@
       "symbol": "6504.T",
       "currency": "JPY",
       "exchange": "JPX",
-      "latestCompletedDate": "2026-12-18",
-      "latestClose": 12205.0,
+      "latestCompletedDate": "2026-12-21",
+      "latestClose": 12545.0,
       "prices": [
-        {
-          "date": "2021-12-20",
-          "close": 5900.0
-        },
-        {
-          "date": "2021-12-21",
-          "close": 6070.0
-        },
         {
           "date": "2021-12-22",
           "close": 6100.0
@@ -52805,6 +52789,10 @@
         {
           "date": "2026-12-18",
           "close": 12205.0
+        },
+        {
+          "date": "2026-12-21",
+          "close": 12545.0
         }
       ]
     },
@@ -52813,17 +52801,9 @@
       "symbol": "SWDY.CA",
       "currency": "EGP",
       "exchange": "CAI",
-      "latestCompletedDate": "2026-12-17",
-      "latestClose": 111.0,
+      "latestCompletedDate": "2026-12-20",
+      "latestClose": 112.94,
       "prices": [
-        {
-          "date": "2021-12-19",
-          "close": 9.5
-        },
-        {
-          "date": "2021-12-20",
-          "close": 9.49
-        },
         {
           "date": "2021-12-21",
           "close": 9.36
@@ -57655,6 +57635,10 @@
         {
           "date": "2026-12-17",
           "close": 111.0
+        },
+        {
+          "date": "2026-12-20",
+          "close": 112.94
         }
       ]
     },
@@ -57663,13 +57647,9 @@
       "symbol": "WRT1V.HE",
       "currency": "EUR",
       "exchange": "HEL",
-      "latestCompletedDate": "2026-12-17",
-      "latestClose": 26.01,
+      "latestCompletedDate": "2026-12-18",
+      "latestClose": 26.38,
       "prices": [
-        {
-          "date": "2021-12-20",
-          "close": 11.565
-        },
         {
           "date": "2021-12-21",
           "close": 11.77
@@ -62693,6 +62673,10 @@
         {
           "date": "2026-12-17",
           "close": 26.01
+        },
+        {
+          "date": "2026-12-18",
+          "close": 26.38
         }
       ]
     }
