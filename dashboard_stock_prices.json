@@ -1,6 +1,6 @@
 {
   "source": "Yahoo Finance",
-  "generatedAt": "2027-01-01T03:57:29.507793+00:00",
+  "generatedAt": "2027-01-02T03:38:59.757227+00:00",
   "range": "5y",
   "interval": "1d",
   "companyCount": 13,
@@ -22749,8 +22749,8 @@
       "symbol": "SU.PA",
       "currency": "EUR",
       "exchange": "PAR",
-      "latestCompletedDate": "2026-12-30",
-      "latestClose": 237.55,
+      "latestCompletedDate": "2026-12-31",
+      "latestClose": 237.75,
       "prices": [
         {
           "date": "2021-12-31",
@@ -27867,6 +27867,10 @@
         {
           "date": "2026-12-30",
           "close": 237.55
+        },
+        {
+          "date": "2026-12-31",
+          "close": 237.75
         }
       ]
     },
@@ -32981,8 +32985,8 @@
       "symbol": "ART.MC",
       "currency": "EUR",
       "exchange": "MCE",
-      "latestCompletedDate": "2026-12-30",
-      "latestClose": 29.1,
+      "latestCompletedDate": "2026-12-31",
+      "latestClose": 29.3,
       "prices": [
         {
           "date": "2022-01-03",
@@ -38095,6 +38099,10 @@
         {
           "date": "2026-12-30",
           "close": 29.1
+        },
+        {
+          "date": "2026-12-31",
+          "close": 29.3
         }
       ]
     },
@@ -52837,8 +52845,8 @@
       "symbol": "SWDY.CA",
       "currency": "EGP",
       "exchange": "CAI",
-      "latestCompletedDate": "2026-12-30",
-      "latestClose": 110.93,
+      "latestCompletedDate": "2026-12-31",
+      "latestClose": 111.19,
       "prices": [
         {
           "date": "2022-01-02",
@@ -57675,6 +57683,10 @@
         {
           "date": "2026-12-30",
           "close": 110.93
+        },
+        {
+          "date": "2026-12-31",
+          "close": 111.19
         }
       ]
     },
